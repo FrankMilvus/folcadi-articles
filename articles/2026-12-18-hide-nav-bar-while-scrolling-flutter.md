@@ -6,6 +6,7 @@ tags: flutter, ux, showdev, folcadi
 published: true
 canonical_url: https://frankmilvus.github.io/folcadi-articles/articles/2026-12-18-hide-nav-bar-while-scrolling-flutter.html
 image: https://raw.githubusercontent.com/FrankMilvus/folcadi-articles/main/images/2026-12-18-hide-nav-bar-while-scrolling-flutter.png
+devto_video: RV0SRCsAjuk
 ---
 
 A bottom navigation bar is easy to take for granted: it sits there, always
