@@ -19,8 +19,8 @@ that button and the dock glides back. Or choose to hide the dock completely and
 reclaim the bottom space on every page. The app remembers your choice, even
 across tab switches.
 
-Prefer to see it move? [Watch the floating dock in action in a 45-second
-Short](https://youtube.com/shorts/RV0SRCsAjuk).
+Prefer to see it move?
+[Watch the floating dock in action in a 45-second Short](https://youtube.com/shorts/RV0SRCsAjuk).
 
 ## What you can do now
 
